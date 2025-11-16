@@ -1,11 +1,3 @@
-# Documentación del Framework Spring
-
-Bienvenido a la recopilación de notas, apuntes y ejemplos profesionales sobre Spring Framework.
-
-Este es un manual de referencia rápida extraído del libro "Spring Framework Notes for Professionals" y adaptado al español.
-
----
-
 ## 📖 Índice de Capítulos
 
 * [Capítulo 1: Primeros Pasos con Spring](Capítulo-1:-Primeros-Pasos-con-Spring)
